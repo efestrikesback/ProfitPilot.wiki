@@ -1,5 +1,3 @@
-# Work Plan for ProfitPilot
-
 ## Weekly Breakdown
 
 ### Week 1 (November 6 - November 10)
